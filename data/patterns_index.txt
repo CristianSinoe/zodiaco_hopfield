@@ -1,0 +1,5 @@
+virgo data/patterns/virgo.txt
+tauro data/patterns/tauro.txt
+acuario data/patterns/acuario.txt
+libra data/patterns/libra.txt
+escorpio data/patterns/escorpio.txt
